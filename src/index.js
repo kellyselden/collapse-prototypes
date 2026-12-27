@@ -1,4 +1,3 @@
-'use strict';
 
 const { getSerialize } = require('json-stringify-safe');
 const debug = require('debug')('collapse-prototypes');
