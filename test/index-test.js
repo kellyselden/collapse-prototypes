@@ -1,4 +1,3 @@
-'use strict';
 
 const { describe } = require('./helpers/mocha');
 const { expect } = require('./helpers/chai');
